@@ -1,0 +1,109 @@
+{
+  "kpis": {
+    "customers": 7043,
+    "churned": 1869,
+    "churn_rate_pct": 26.5,
+    "monthly_revenue": 456116.6,
+    "revenue_lost": 139130.85,
+    "revenue_lost_pct": 30.5
+  },
+  "model": {
+    "cross_validation": {
+      "Logistic regression": {
+        "auc": 0.85,
+        "sd": 0.016
+      },
+      "Random forest": {
+        "auc": 0.846,
+        "sd": 0.015
+      },
+      "Gradient boosting": {
+        "auc": 0.847,
+        "sd": 0.016
+      }
+    },
+    "train_customers": 5282,
+    "test_customers": 1761,
+    "test_churners": 467,
+    "test_auc": 0.851,
+    "test_average_precision": 0.664,
+    "rule_auc": 0.798,
+    "contact_share_pct": 20,
+    "contacted": 352,
+    "contacted_churn_rate_pct": 67.6,
+    "churners_found_pct": 51.0,
+    "rule_churners_found_pct": 43.3,
+    "lost_revenue_found_pct": 54.5,
+    "mean_predicted_risk_pct": 26.4,
+    "actual_test_churn_pct": 26.5
+  },
+  "risk_groups": {
+    "1": {
+      "predicted_pct": 0.9,
+      "actual_pct": 0.6
+    },
+    "2": {
+      "predicted_pct": 2.1,
+      "actual_pct": 0.6
+    },
+    "3": {
+      "predicted_pct": 4.4,
+      "actual_pct": 4.5
+    },
+    "4": {
+      "predicted_pct": 8.1,
+      "actual_pct": 9.7
+    },
+    "5": {
+      "predicted_pct": 14.0,
+      "actual_pct": 17.0
+    },
+    "6": {
+      "predicted_pct": 22.5,
+      "actual_pct": 24.4
+    },
+    "7": {
+      "predicted_pct": 32.9,
+      "actual_pct": 32.4
+    },
+    "8": {
+      "predicted_pct": 44.9,
+      "actual_pct": 40.9
+    },
+    "9": {
+      "predicted_pct": 58.0,
+      "actual_pct": 60.2
+    },
+    "10": {
+      "predicted_pct": 76.8,
+      "actual_pct": 75.0
+    }
+  },
+  "odds_ratios": {
+    "Contract_Two year": 0.21,
+    "InternetService_No": 0.43,
+    "log_tenure": 0.45,
+    "Contract_One year": 0.49,
+    "PhoneService": 0.65,
+    "OnlineSecurity": 0.69,
+    "TechSupport": 0.74,
+    "Dependents": 0.82,
+    "OnlineBackup": 0.86,
+    "PaymentMethod_Bank transfer (automatic)": 1.01,
+    "PaymentMethod_Mailed check": 1.02,
+    "DeviceProtection": 1.02,
+    "Partner": 1.02,
+    "SeniorCitizen": 1.22,
+    "StreamingTV": 1.34,
+    "PaymentMethod_Electronic check": 1.37,
+    "StreamingMovies": 1.41,
+    "MultipleLines": 1.48,
+    "PaperlessBilling": 1.53,
+    "InternetService_Fiber optic": 2.5
+  },
+  "current_customers": {
+    "total": 5174,
+    "risk_50pct_or_more": 481,
+    "their_monthly_bills": 37248.15
+  }
+}
